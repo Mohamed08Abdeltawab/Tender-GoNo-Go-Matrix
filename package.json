@@ -1,0 +1,14 @@
+{
+  "name": "tender-go-no-go",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @tender/web dev",
+    "dev:api": "pnpm --filter @tender/api dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
+

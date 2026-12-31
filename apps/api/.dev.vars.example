@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars for local development (never commit .dev.vars).
+# For production, set secrets via: wrangler secret put <SECRET_NAME>
+
+DATABASE_URL="postgresql://USER:PASSWORD@HOST/DATABASE?sslmode=require"
+GEMINI_API_KEY="your-gemini-api-key"
+OPENROUTER_API_KEY="your-openrouter-api-key"
+

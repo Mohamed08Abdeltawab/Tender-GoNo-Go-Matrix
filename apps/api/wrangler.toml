@@ -1,0 +1,15 @@
+name = "tender-go-no-go-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-31"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
+
+[vars]
+# Comma-separated list of allowed CORS origins (add your Cloudflare Pages URL in prod)
+ALLOWED_ORIGINS = "http://localhost:5173,http://127.0.0.1:5173"
+
